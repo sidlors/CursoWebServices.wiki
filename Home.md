@@ -22,7 +22,7 @@ ________________________________________________________
 
 Introduce a suite of specifications and APIs for communicating between applications across the Internet.
 
-![](http://snag.gy/9q8it.jpg()
+![](http://snag.gy/9q8it.jpg)
 
 ###Conceptual Model
 
