@@ -2,8 +2,8 @@
 
 Objectives On completion of this module, you should:
 * Understand how to create web services using JAX-WS:
-  > Bottom-up, starting from Java classes
-  > Top-down, starting from WSDL descriptions
+  + Bottom-up, starting from Java classes
+  + Top-down, starting from WSDL descriptions
 * Understand how to deploy web services providers using JavaSE.
 * Understand how to create and deploy simple web services clients using JavaSE.
 
@@ -11,7 +11,7 @@ Objectives On completion of this module, you should:
 
 * Is a technology for building web services and clients that communicate using XML
 * Supports message-oriented and RPC-oriented web services
-  > even RESTful web services, with a bit of work...
+  + even RESTful web services, with a bit of work...
 * Relies heavily on the use of annotations
 * Supports WS-I Basic Profile 1.1
 * Hides the complexity of SOAP interaction from the developer
@@ -78,18 +78,18 @@ Requirements on the Java Class
 * Must be public By default, every public method in the class will be part of the web service.
 * must not be static or final
 * must have JAXB-compatible parameters and return types
-   > Parameters and return types must not implement the java.rmi.Remote interface.
+   + Parameters and return types must not implement the java.rmi.Remote interface.
 
 ##Generating Portable Artifacts
 ###WSDL Description and Supporting Files
 
 * JAX-WS might need additional artifacts to support the web service provider:
-  > JAXB classes, to represent SOAP messages
-  > A WSDL file, for clients to access the web service
+  + JAXB classes, to represent SOAP messages
+  + A WSDL file, for clients to access the web service
 * These can be generated using apt or wsgen
- > apt [-d outputDir] sourceFile ...
-wsgen [-d outputDir] classFile ...
-  > JAX-WS can deliver WSDL descriptions dynamically:
+  > apt [-d outputDir] sourceFile ...
+    wsgen [-d outputDir] classFile ...
+  + JAX-WS can deliver WSDL descriptions dynamically:
   http://host:port/path/to/service?WSDL
 
 ##Generated WSDL
@@ -242,11 +242,11 @@ transport="http://schemas.xmlsoap.org/soap/http"/>
 The wsimport tool is a command-line tool to import a WSDL and to generate a SEI interface.
 
 * The generated interface can be either:
-  > Implemented on the server to build a web service, or
-  > Used on the client to invoke the web service
+  + Implemented on the server to build a web service, or
+  + Used on the client to invoke the web service
 * Some of the important command-line switches include:
-  > -d - location of generated class files
-  > -s - location of generated source files
+  + -d - location of generated class files
+  + -s - location of generated source files
 wsimport http://host:port/path?wsdl
 wsimport PassengerManagerService.wsdl
 
@@ -282,13 +282,13 @@ private PassengerDAO dao = new PassengerDAO();
 ```
 ###Customizing Generated Code
 * Just as in the Java-to-WSDL scenario, one can customize:
-  > the package name where generated classes will be placed
-  > the name for the type generated for a WS port
-  > the name for the method generated for a WS operation
+  + the package name where generated classes will be placed
+  + the name for the type generated for a WS port
+  + the name for the method generated for a WS operation
 * developer can introduce overloading in the generated code
 * There are two ways to specify this customization detail:
-  > embedded declarations within the WSDL file
-  > separate customization XML file
+  + embedded declarations within the WSDL file
+  + separate customization XML file
 
 ###Embedded Customization
 Custom Package Name
@@ -325,3 +325,75 @@ Custom Package Name
 		</portType>
 	</definitions>
 ```
+###Generated Code
+
+From Customized WSDL
+```java
+package com.example.custom;
+@WebService(name = "CustomPassengerManager",
+targetNamespace = "urn://Traveller")
+public interface CustomManager {
+@WebMethod(operationName = "addPassenger")
+public long add(
+@WebParam(name = "firstName",
+targetNamespace = "urn://Traveller")
+String firstName,
+ @WebParam(name = "lastName",
+ targetNamespace = "urn://Traveller")
+ String lastName);
+}
+
+```
+
+Schema Validation
+
+* JAX-WS won’t validate web service calls against XML schema constraints unless requested:
+
+```java
+
+@SchemaValidation
+@WebService(endpointInterface="com.example.generated.PassengerManager")
+public class PassengerManager implements com.example.generated.PassengerManager {
+public long addPassenger(String firstName, String lastName) {
+  Passenger newPassenger =  new Passenger(firstName, lastName, null, null);
+ return dao.add(null, newPassenger ).getId();
+}
+```
+
+##Comparing Development Approaches
+
+* Each of the development approaches has benefits and costs, and is best suited to specific scenarios.
+* You should decide on a specific development approach based on the needs of the development effort.
+
+Strong Typing for Web Services A benefit of the top-down approach Fully worked WSDL can specify data and message
+types to fine granularity, using the full power of XML schema and allowing clients as well as servers to validate message content locally as follows:
+
+* When you generate Java from WSDL, you can map strong XML types to Java and validate those types using generated code.
+* When you generate WSDL from Java, the generated types are weaker.
+
+###Benefits of a Bottom-Up Approach
+
+When you provide a web service interface to an existing enterprise application, you should work from Java code:
+
+* You can use the quickest development path.
+* It is a natural approach, especially when business logic has already been implemented.
+* You can map existing domain models directly to WSDL with little effort.
+* You can re-use a service facade as a mediator to the domain logic for other types of applications and clients.
+
+###Benefits of a Top-Down Approach
+
+Working from WSDL provides the following advantages:
+
+* WSDL is better suited when the service developer is not also the author of the service.
+* The strong typing is shared using the WSDL file itself.
+* Interoperability is easier to achieve.
+* Serializable types are expressed first in the XML schema and then mapped to one or more program languages and object models.
+* Client-side validation is easier to implement.
+
+###Deploying POJO WS Providers
+
+There are two ways to deploy a POJO Web Service Provider:
+
+* Use the Endpoint machinery in JAX-WS on JavaSE
+* Rely on a web container that includes support for JAX-WS
+
