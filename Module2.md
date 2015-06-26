@@ -110,7 +110,7 @@ wsgen [-d outputDir] classFile ...
  </operation>
  </portType>
  ```
-###Schema
+###Default Schema
  ```xml
  <xs:element name="addAirport" type="tns:addAirport"/>
 <xs:element name="addAirportResponse" type="tns:addAirportResponse"/>
@@ -127,7 +127,7 @@ wsgen [-d outputDir] classFile ...
  </xs:complexType>
  ```
  
- Respose
+###Default Request
 ```xml 
  <S:Envelope xmlns:ser="http://server.jaxws.example.com/"
  xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
@@ -139,4 +139,189 @@ wsgen [-d outputDir] classFile ...
  </ser:addAirport>
  </S:Body>
  </S:Envelope>
+```
+###Default Response
+```xml
+<S:Envelope
+ xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+ <S:Body>
+ <ns2:addAirportResponse
+ xmlns:ns2="http://server.jaxws.example.com/">
+ <return>1</return>
+ </ns2:addAirportResponse>
+ </S:Body>
+ </S:Envelope>
+```
+
+
+##Starting From a WSDL Description
+
+![](http://snag.gy/EL1Le.jpg)
+
+##Structure of a WSDL file
+
+![](http://snag.gy/vX85G.jpg)
+
+###Definition of a Service Using WSDL
+
+![](http://snag.gy/Bp3X6.jpg)
+
+###Generation WSDL
+
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions name="PassengerManagerPort.wsdl"
+xmlns="http://schemas.xmlsoap.org/wsdl/"
+xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/"
+xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/"
+xmlns:tns="urn://Traveller/"
+targetNamespace="urn://Traveller/">
+<types>
+ <xsd:schema>
+ <xsd:import namespace="urn://Traveller/"
+ schemaLocation="PassengerManagerSchema.xsd"/>
+ </xsd:schema>
+ </types>
+<message name="addPassengerRequest">
+<part name="params" element="tns:addPassenger"/>
+</message>
+<message name="addPassengerResp">
+<part name="params" element="tns:addPassengerResponse"/>
+</message>
+<portType name="PassengerManager">
+<operation name="addPassenger">
+<input name="in1" message="tns:addPassengerRequest"/>
+<output name="out1" message="tns:addPassengerResp"/>
+</operation>
+</portType>
+</definitions>
+```
+###WSDL Schema
+
+```xml
+<xsd:schema id="PassengerManagerSchema.xsd"
+xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+xmlns:tns="urn://Traveller/"
+elementFormDefault="qualified"
+targetNamespace="urn://Traveller/">
+<xsd:element name="addPassenger">
+<xsd:complexType>
+<xsd:sequence>
+<xsd:element name="firstName" type="xsd:string"/>
+ <xsd:element name="lastName" type="xsd:string"/>
+ </xsd:sequence>
+ </xsd:complexType>
+ </xsd:element>
+```
+
+###Binding
+
+```xml
+ <binding name="binding" type="tns:PassengerManager">
+<soap:binding style="document"
+transport="http://schemas.xmlsoap.org/soap/http"/>
+<operation name="addPassenger">
+<soap:operation/>
+<input><soap:body use="literal"/></input>
+<output><soap:body use="literal"/></output>
+</operation>
+</binding>
+ <service name="PassengerManagerService">
+ <port name="PassengerManager" binding="tns:binding">
+ <soap:address
+ location="http://localhost:8080/passengerManager"/>
+ </port>
+ </service>
+```
+
+
+###Generating Implementation Artifacts
+
+The wsimport tool is a command-line tool to import a WSDL and to generate a SEI interface.
+
+* The generated interface can be either:
+  > Implemented on the server to build a web service, or
+  > Used on the client to invoke the web service
+* Some of the important command-line switches include:
+  > -d - location of generated class files
+  > -s - location of generated source files
+wsimport http://host:port/path?wsdl
+wsimport PassengerManagerService.wsdl
+
+###Generated Java SEI
+
+```java
+package com.example.generated;
+@WebService(name = "PassengerManager",
+targetNamespace = "urn://Traveller/")
+public interface PassengerManager {
+@WebMethod
+public long addPassenger(
+@WebParam(name = "firstName",
+targetNamespace = "urn://Traveller/")
+String firstName,
+ @WebParam(name = "lastName",
+ targetNamespace = "urn://Traveller/")
+ String lastName);
+}
+```
+
+```java
+@WebService(endpointInterface="com.example.generated.PassengerManager")
+public class PassengerManager implements com.example.generated.PassengerManager {
+public long
+addPassenger(String firstName, String lastName) {
+Passenger newPassenger =
+new Passenger(firstName, lastName, null, null);
+return dao.add(null, newPassenger ).getId();
+}
+private PassengerDAO dao = new PassengerDAO();
+}
+```
+###Customizing Generated Code
+* Just as in the Java-to-WSDL scenario, one can customize:
+  > the package name where generated classes will be placed
+  > the name for the type generated for a WS port
+  > the name for the method generated for a WS operation
+* developer can introduce overloading in the generated code
+* There are two ways to specify this customization detail:
+  > embedded declarations within the WSDL file
+  > separate customization XML file
+
+###Embedded Customization
+Custom Package Name
+
+```xml
+    <definitions name="CustomPassengerManagerService.wsdl" xmlns="http://schemas.xmlsoap.org/wsdl/">
+	<jaxws:bindingsxmlns:jaxws="http://java.sun.com/xml/ns/jaxws">
+		<jaxws:package name="com.example.custom"/>
+	</jaxws:bindings>
+	<service name="CustomPassengerManagerService">
+		<port name="CustomPassengerManager" binding="tns:CustomPassengerManagerBinding">
+			<soap:address  location="http://localhost:8080/customManager"/>
+		</port>
+	</service>
+	<definitions name="CustomPassengerManagerPort.wsdl" xmlns:jaxws="http://java.sun.com/xml/ns/jaxws" xmlns="http://schemas.xmlsoap.org/wsdl/">
+		<!-- types -->
+		<portType name="CustomPassengerManager">
+			<jaxws:bindings>
+				<jaxws:class name="CustomManager"/>
+			</jaxws:bindings>
+			<!-- operations ... -->
+		</portType>
+	</definitions>
+
+	<definitions name="CustomPassengerManagerPort.wsdl" xmlns:jaxws="http://java.sun.com/xml/ns/jaxws" xmlns="http://schemas.xmlsoap.org/wsdl/">
+		<!-- types -->
+		<portType name="CustomPassengerManager">
+			<operation name="addPassenger">
+				<jaxws:bindings>
+					<jaxws:method name="add"/>
+				</jaxws:bindings>
+				<!-- messages ... -->
+			</operation>
+		</portType>
+	</definitions>
 ```
