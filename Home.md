@@ -14,7 +14,7 @@ On completion of this course, you should be able to:
 * Understand and use the JAX-RS technology to deploy and consume web services.
 
 ![](http://snag.gy/WrZn2.jpg)
-![](http://postimg.org/image/vh23matbb/)
+![](http://s7.postimg.org/vh23matbd/D65185_GC11_ep_pdf_Foxit_Reader_Page_1.jpg)
 
 ________________________________________________________
 
