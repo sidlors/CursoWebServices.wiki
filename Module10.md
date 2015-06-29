@@ -12,7 +12,7 @@ Un Restful WS tiene las siguientes características:
 
 * El uso de Ancho de Banda es considerablemente menor al usado por Big WS, lo que permite que dispositivos con bajo nivel de Ancho de Banda y procesamiento esten dentro de una estrategia de exposición y consumo de servicios empresariales
 
-*No dependen de una implementación compleja para ser consumidos. Pueden consumirse de AJAX a través de cualquier Framework JavaScript
+* No dependen de una implementación compleja para ser consumidos. Pueden consumirse de AJAX a través de cualquier Framework JavaScript
 
 ###Definiciones
 * REpresentational State Transfer defines the architectural style of the World Wide Web
