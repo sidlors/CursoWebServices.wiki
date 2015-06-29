@@ -1,4 +1,4 @@
-##Welcome to the CursoWebServices wiki!
+##Bienvenido al curso Java Web Services.
 
 
 ###Objetivos
