@@ -36,5 +36,5 @@ Introducir un conjunto de especificaciones y APIs para la comunicación entre ap
 
 Big Web Services y RESTful no comparten los mismos criterios de implementación e integración. Estan diseñados para propósitos distintos y su uso debe estar justificado por las necesidades técnicas y de negocio.
 
-
+![](http://snag.gy/kP7zU.jpg)
 
