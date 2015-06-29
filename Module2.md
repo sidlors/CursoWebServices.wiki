@@ -33,19 +33,8 @@ Un Web Service que usa SOAP puede incluir los siguientes elementos
 ![](http://snag.gy/Rc7h7.jpg)
 
 
-Hay dos modelos de arquitectura de servicios web: 
+![](http://snag.gy/f1xwr.jpg)
 
-* Simple Object Access Protocol (SOAP) -basada Estilo tradicional de desarrollo de Web Services basado en mensajes XML y definición
-de estructura y contenido a través de documentos WSDL y XSD. Utiliza el protocolo de intercambio de
-mensajería SOAP. Estan implementados por el API JAX-WS
-
-* Representational State Transfer (REST) -basado (también conocido como REST) Representational State Transfer (RESTful) es usado para transacciones simples y escenarios de integración adhoc. Intercambian mensajes en diferentes formatos sobre HTTP y no necesitan de una definición de estructura y/o contenido. Estan implementados por el API JAX-RS
-
-Características comunes de los dos modelos son los siguientes: 
-
-* El uso de XML 
-* Confíe en HTTP como una diferencia clave protocolo de transporte entre los dos modelos: 
-* Servicios web basados en SOAP tienen  definición formal de servicio (utilizando WSDL)
 
 ##Terminología
 
