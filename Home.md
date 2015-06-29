@@ -23,6 +23,17 @@ ________________________________________________________
 
 Introducir un conjunto de especificaciones y APIs para la comunicación entre aplicaciones a través de Internet.
 
+###Web Services da muchos beneficios:
+
+  1.  Independencia en plataforma: 
+    Web Services are now available in nearly all platforms:
+      a) Hardware: mainframe, midrange, personal and mobile devices
+      b) SO: UNIX, Windows, Mainframe OS, Android, and iPhones
+  2.  Re-uso de la infraestructura existente: HTTP, SMTP, and JMS protocols
+  3.  Bajo acoplamiento entre los componentes de software
+  4.  Reducen costos e incrementan su velocidad en de intregración.
+  5.  Dejan una arquitectura abierta a protocolos de comunicación
+
 ![](http://snag.gy/9q8it.jpg)
 
 ###Conceptual Model
@@ -79,4 +90,3 @@ Esta capa especifica la interface al usuario del servicio, ejemplo: WSDL.
 ###The Service Discovery layer
 
 Esta capa ensambla un registro comun y ofrece la funcionalidad, es esta caso: UDDI.
-
