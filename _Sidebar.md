@@ -1,8 +1,11 @@
 Modulo 1 Presentacion
-   * [Module 1](Home)
+   * [Modulo 1](Home)
 
 Modulo 2 Servicios Java SOAP 
-   * [Module 2](Module2)
+   * [Modulo 2](Module2)
+
+Modulo 3 Soap, WSDL, JABX
+   * [Modulo 3](Module3)
 
 Modulo 10 Servicios Java RESTful
-   * [Module 10](Module10)
+   * [Modulo 10](Module10)
