@@ -38,6 +38,19 @@ Un Web Service que usa SOAP puede incluir los siguientes elementos
 
 ##Terminología
 
+###Namespace
+
+XML and Namespaces Es un conjunto de nombres lógicamente relacionados en el que cada nombre debe ser único
+
+* Facilita el acceso a nombres únicos
+* Garantiza la unicidad de sus miembros reduciendo la ambigüedad en definiciones
+* Antes de que un nuevo nombre se añada a un espacio de nombres, una autoridad de espacio de nombres debe asegurarse de que el nuevo nombre no existe en el espacio de nombres
+
+En una familia existe un espacio de nombres, donde los representantes de la familia deciden que nombre tendrá cada
+nuevo integrante.
+
+Ellos se aseguran de que los nombres que identifican a cada miembro, sean únicos e irrepetibles.
+
 ###SOAP: Simple Object Access Protocol
 
 * Es un protocolo estándar que define la interacción entre dos objetos en procesos independientes a través de su interpretación como documentos XML.
