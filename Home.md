@@ -58,3 +58,23 @@ Oracle dice:
 
 ![](http://snag.gy/Y7dpU.jpg)
 
+##Modelo SOAP
+
+A web service protocol stack is a set of various protocols that can be used to test and execute web services. The whole stack has layers which are four in number i.e. Service Transport Layer, XML Messaging Layer, Service Description Layer and Service Discovery layer.
+
+###The Service Transport layer
+
+This layer transfer messages between different applications, For example: HTTP, SMTP, FTP, and Blocks Extensible Exchange Protocol (BEEP).
+
+###The XML Messaging layer
+
+This layer at each end encodes messages in XML format so that messages can be easily understood , For example: XML-RPC and SOAP.
+
+###The Service Description layer 
+
+This layer specify the user interface to a web service, For example: WSDL.
+
+###The Service Discovery layer
+
+This layer assemble services to a common registry and offer plain publish functionality, For example: UDDI.
+
