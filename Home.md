@@ -15,7 +15,7 @@ Al término de este curso, usted debería ser capaz de:
 
 
 ![comp1](http://snag.gy/WrZn2.jpg)
-![comp2](http://goo.gl/jufxvG)
+![comp2](http://tinyurl.com/o49sso9)
 
 ________________________________________________________
 
@@ -160,4 +160,3 @@ Session Beans as Service Endpoints Web service endpoints implemented in session 
 * Declarative Security Authentication and Authorization
 * Scalability through pooling
 * Availability through clustering
-
