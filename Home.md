@@ -15,7 +15,7 @@ Al término de este curso, usted debería ser capaz de:
 
 
 ![comp1](http://snag.gy/WrZn2.jpg)
-![comp2](http://s7.postimg.org/vh23matbd/D65185_GC11_ep_pdf_Foxit_Reader_Page_1.jpg)
+![comp2](http://goo.gl/jufxvG)
 
 ________________________________________________________
 
