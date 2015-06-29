@@ -62,6 +62,8 @@ Oracle dice:
 
 A web service protocol stack is a set of various protocols that can be used to test and execute web services. The whole stack has layers which are four in number i.e. Service Transport Layer, XML Messaging Layer, Service Description Layer and Service Discovery layer.
 
+![](http://snag.gy/YosFK.jpg)
+
 ###The Service Transport layer
 
 This layer transfer messages between different applications, For example: HTTP, SMTP, FTP, and Blocks Extensible Exchange Protocol (BEEP).
