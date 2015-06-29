@@ -7,6 +7,21 @@ Objectives On completion of this module, you should:
 * Understand how to deploy web services providers using JavaSE.
 * Understand how to create and deploy simple web services clients using JavaSE.
 
+
+____________________________________________________________________________
+
+### Servicios web Java Basados en SOAP
+
+Un Web Service que usa SOAP puede incluir los siguientes elementos
+
+* Un contrato formal que describa la interface que el Web Service ofrece para el intercambio de mensajes
+
+* Debe de proveer elementos de direccionamiento automático y asistido, seguridad, confiabilidad, coordinación y manejo de transacciones
+
+* Procesamiento sincrono y asíncrono de transacciones
+
+
+
 ###Java API for XML Web Services (JAX-WS):
 
 * Is a technology for building web services and clients that communicate using XML
@@ -397,3 +412,19 @@ There are two ways to deploy a POJO Web Service Provider:
 * Use the Endpoint machinery in JAX-WS on JavaSE
 * Rely on a web container that includes support for JAX-WS
 
+
+
+### SAAJ Client
+
+Un SOAP con adjuntos API para Java (SAAJ) es más complejo de escribir. Permite a los desarrolladores tengan acceso directo a los métodos de creación de mensajes SOAP. Puede manipular XML directamente utilizando las API de Java.
+
+A diferencia del ejemplo en el capítulo 1 de escribir el código de cliente que utiliza JAX-RPC, escribiendo un cliente SAAJ puede ser laborioso. SAAJ permite un tamaño reducido y soporte para datos binarios; sin embargo, es difícil trabajar con en varios formatos de datos binarios.
+
+Los pasos para crear un cliente SOAP utilizando SAAJ son los siguientes:
+1. Crear un mensaje SOAP que incluye un encabezado SOAP y el cuerpo SOAP.
+2. Añada los elementos necesarios en el encabezado SOAP y el cuerpo SOAP.
+3. Crear una conexión SOAP (URL).
+4. Envíe el mensaje SOAP al servidor SOAP.
+5. Proceso el mensaje de respuesta.
+Un cliente SOAP puede ser escrito en Java con una comprensión básica de los mensajes SOAP. Un código de cliente de
+el servicio HelloWorld es como sigue.
