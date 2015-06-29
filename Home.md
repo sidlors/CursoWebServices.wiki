@@ -33,8 +33,28 @@ Introducir un conjunto de especificaciones y APIs para la comunicación entre ap
 
 ![](http://snag.gy/8mxb9.jpg)
 
+###Modelos De Servicios
+
+Hay dos modelos de arquitectura de servicios web: 
+
+* Simple Object Access Protocol (SOAP) -Estilo tradicional de desarrollo de Web Services basado en mensajes XML y definición
+de estructura y contenido a través de documentos WSDL y XSD. Utiliza el protocolo de intercambio de
+mensajería SOAP. Estan implementados por el API JAX-WS
+
+* Representational State Transfer (REST) - Representational State Transfer (RESTful) es usado para transacciones simples y escenarios de integración adhoc. Intercambian mensajes en diferentes formatos sobre HTTP y no necesitan de una definición de estructura y/o contenido. Estan implementados por el API JAX-RS
+
+Características comunes de los dos modelos son los siguientes: 
+
+* El uso de XML 
+* Confíe en HTTP como una diferencia clave protocolo de transporte entre los dos modelos: 
+* Servicios web basados en SOAP tienen  definición formal de servicio (utilizando WSDL)
+
 
 Big Web Services y RESTful no comparten los mismos criterios de implementación e integración. Estan diseñados para propósitos distintos y su uso debe estar justificado por las necesidades técnicas y de negocio.
 
 ![](http://snag.gy/kP7zU.jpg)
+
+Oracle dice:
+
+![](http://snag.gy/Y7dpU.jpg)
 
