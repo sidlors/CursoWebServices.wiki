@@ -421,10 +421,11 @@ Un SOAP con adjuntos API para Java (SAAJ) es más complejo de escribir. Permite 
 A diferencia del ejemplo en el capítulo 1 de escribir el código de cliente que utiliza JAX-RPC, escribiendo un cliente SAAJ puede ser laborioso. SAAJ permite un tamaño reducido y soporte para datos binarios; sin embargo, es difícil trabajar con en varios formatos de datos binarios.
 
 Los pasos para crear un cliente SOAP utilizando SAAJ son los siguientes:
-1. Crear un mensaje SOAP que incluye un encabezado SOAP y el cuerpo SOAP.
-2. Añada los elementos necesarios en el encabezado SOAP y el cuerpo SOAP.
-3. Crear una conexión SOAP (URL).
-4. Envíe el mensaje SOAP al servidor SOAP.
-5. Proceso el mensaje de respuesta.
+  1. Crear un mensaje SOAP que incluye un encabezado SOAP y el cuerpo SOAP.
+  2. Añada los elementos necesarios en el encabezado SOAP y el cuerpo SOAP.
+  3. Crear una conexión SOAP (URL).
+  4. Envíe el mensaje SOAP al servidor SOAP.
+  5. Proceso el mensaje de respuesta.
+
 Un cliente SOAP puede ser escrito en Java con una comprensión básica de los mensajes SOAP. Un código de cliente de
 el servicio HelloWorld es como sigue.
