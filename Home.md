@@ -60,23 +60,23 @@ Oracle dice:
 
 ##Modelo SOAP
 
-A web service protocol stack is a set of various protocols that can be used to test and execute web services. The whole stack has layers which are four in number i.e. Service Transport Layer, XML Messaging Layer, Service Description Layer and Service Discovery layer.
+Es una pila de protocolos de servicio web que se pueden utilizar para probar y ejecutar los servicios web. Toda la pila tiene 4 capas,  es decir la capa de transporte de servicio, Capa de mensajería XML, capa de descripción del servicio y capa de descubrimiento de servicios.
 
 ![](http://snag.gy/YosFK.jpg)
 
 ###The Service Transport layer
 
-This layer transfer messages between different applications, For example: HTTP, SMTP, FTP, and Blocks Extensible Exchange Protocol (BEEP).
+Esta capa es la de transferencia de mensajes entre las diferentes aplicaciones, Por ejemplo: HTTP, SMTP, FTP, and Blocks Extensible Exchange Protocol (BEEP).
 
 ###The XML Messaging layer
 
-This layer at each end encodes messages in XML format so that messages can be easily understood , For example: XML-RPC and SOAP.
+En esta capa cada punto final codifica mensajes en formato XML para que que los mensajes sean fácilmente entendidos, como ejemplo tenemos: XML-RPC y SOAP.
 
 ###The Service Description layer 
 
-This layer specify the user interface to a web service, For example: WSDL.
+Esta capa especifica la interface al usuario del servicio, ejemplo: WSDL.
 
 ###The Service Discovery layer
 
-This layer assemble services to a common registry and offer plain publish functionality, For example: UDDI.
+Esta capa ensambla un registro comun y ofrece la funcionalidad, es esta caso: UDDI.
 
