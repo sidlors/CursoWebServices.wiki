@@ -1,8 +1,10 @@
 ###El protocolo SOAP
 
-SOAP defines the XML messages exchanged between the consumer and the provider . SOAP is the standard web services application protocol. It gives the communication mechanism to connect web services and exchanging formatted XML data across a network protocol, commonly HTTP.
+SOAP define los mensajes XML intercambiados entre el consumidor y el proveedor. SOAP es el protocolo de aplicación de servicios web estándar. Le da al mecanismo de comunicación para conectar servicios web e intercambio de datos con formato XML a través de un protocolo de red, comúnmente HTTP. 
 
-Like WSDL, SOAP relies heavily on XML because a SOAP message is an XML document containing several elements ( envelope, header, body, etc). Instead of using HTTP to request a web page from a browser, SOAP sends an XML message via a HTTP request and receives a reply via a HTTP response.
+Como WSDL, SOAP se basa principalmente en XML porque un mensaje SOAP es un documento XML que contiene varios elementos (sobre, cabeza, cuerpo, etc). En lugar de utilizar HTTP para solicitar una página web desde un navegador, SOAP envía un mensaje XML a través de una petición HTTP y recibe una respuesta a través de una respuesta HTTP. 
+
+SOAP se implementó como un plug-in para muchas plataformas middleware y habilito el intercambio de datos a través de Internet además de la intranet. haciendo énfasis en servicios RPC por lo tanto SOAP se volvió extensamente una implantación amplia de protocolo ligado a través de Internet. Finalmente, la necesidad de interacciones distintas de RPC llevó al cambio de la documentación.
 
 SOAP was implemented as a plug-in to many middleware platforms and enabled data exchange over the Internet in addition to intranet. The initial emphasis on RPC thus allowed SOAP to become widely implemented as a wire-protocol over the Internet. Eventually, the need for interactions other than RPC led to the Documentation type of exchange. 
 
