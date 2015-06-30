@@ -57,6 +57,7 @@ Con JAXB podemos
 * Validate XML content during unmarshalling and at runtime
 * Customize JAXB schema-to-Java bindings
 
+###XML Schema
 
 
 ### SAAJ Client
