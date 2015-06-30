@@ -60,7 +60,7 @@ Un WSDL publicado describe en detalle el contrato, que puede incluir _messages, 
 
 En RPC, un desarrollador define una interfaz de un componente que se expone a las aplicaciones externas que no comparten el mismo lenguaje. 
 
-Una vez que se describe una interfaz, en la mayoría de los casos una herramienta ([wsimport]())es utilizada para generar stubs cliente y  stubs del lado  del servidor para usar. La aplicación de servidor utiliza la agrupación de servidor para su ejecución del servicio, mientras que la aplicación cliente utiliza el resguardo del cliente por su invocación de servicio.
+Una vez que se describe una interfaz, en la mayoría de los casos una herramienta ([wsimport]()) es utilizada para generar stubs cliente y  proxy del lado  del servidor. La aplicación de servidor utiliza la agrupación de servidor para su ejecución del servicio, mientras que la aplicación cliente utiliza el resguardo del cliente por su invocación de servicio.
 
 ###Estructura WSDL 
 
