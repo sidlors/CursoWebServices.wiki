@@ -62,14 +62,14 @@ En RPC, un desarrollador define una interfaz de un componente que se expone a la
 
 Una vez que se describe una interfaz, en la mayoría de los casos una herramienta ([wsimport]())es utilizada para generar stubs cliente y  stubs del lado  del servidor para usar. La aplicación de servidor utiliza la agrupación de servidor para su ejecución del servicio, mientras que la aplicación cliente utiliza el resguardo del cliente por su invocación de servicio.
 
-###WSDL structure
+###Estructura WSDL 
 
 
-WSDL se compone de dos partes: la interfaz abstracta y aplicación concreta. Mientras que la interfaz abstracta describe las operaciones y mensajes de un servicio, la parte concreta se une la interfaz abstracta con una dirección de red concreto. Por lo tanto, los dos juntos comprenden un servicio.
+WSDL se compone de dos partes: la interfaz abstracta y concreta. Mientras que la interfaz abstracta describe las operaciones y mensajes de un servicio, la parte concreta se une la interfaz abstracta con una dirección de red concreto. Por lo tanto, los dos juntos comprenden un servicio.
 
 Un WSDL es un documento XML con un elemento raíz llamado definitions. 
 
-**definitions** incluye dos partes: [abstract]() y [concrete](). Las descripciones abstractas consisten en types, message, y portType. La parte concreta se compone de binding y service. 
+**definitions** incluye dos partes: [abstract](WSDL-parte-abstracta) y [concrete](WSDL-implementacion-concreta). Las descripciones abstractas consisten en types, message, y portType. La parte concreta se compone de binding y service. 
 
 Abstract describen las operaciones que son independientes del modo en que  servicio sera implementado, mientras que la parte de concrete especifica el protocolo y la ubicación del servicio donde puede ser invocado
 
@@ -100,11 +100,12 @@ El elemento \<portType\> consiste en un conjunto abstracto de las operaciones. E
 
 ###\<operation\> element
 
-A service may have one or more operations (or methods). Each operation is independently defined with 
-one input message, one output message, and an optional fault message. These messages are defined using 
-the message element. Similar to a Java class definition, each operation defines a behavior of a service.
+Un servicio puede tener una o más operaciones (o métodos). Cada operación se define independientemente con un mensaje de entrada, un mensaje de salida, y un mensaje de fallo opcional. Estos mensajes se definen mediante el elemento \<message \>. Similar a una definición de clases Java, cada operación define un comportamiento de un servicio.
 
-##WSDL parte concreta
+##WSDL implementación concreta
+
+El elemento <binding> del WSDL conecta la interfaz abstracta WSDL para la implementación concreta. En esta sección, vamos a prestar atención específica al elemento <binding>, donde la conexión se lleva a cabo.
+Esto, de alguna manera, <binding> es el elemento central de toda la especificación WSDL. Aquí es donde los dos mundos se encuentran.
 
 The <binding> element of the WSDL connects the WSDL abstract interface to concrete implementation. 
 In this section, we will pay specific attention to the <binding> element where the connection takes place. 
