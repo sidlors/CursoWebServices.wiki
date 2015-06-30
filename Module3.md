@@ -5,7 +5,7 @@ SOAP define los mensajes XML intercambiados entre el consumidor y el proveedor. 
 
 Asi como WSDL, SOAP se basa principalmente en XML porque un mensaje SOAP es un documento XML que contiene varios elementos.
 
-*Envelope: ( Obligatorio ) Define el inicio y fin del mensaje.
+* Envelope: ( Obligatorio ) Define el inicio y fin del mensaje.
 
 * Header: ( Opcional ) Contiene un conjunto opcional de atributos que identifican el formato del mensaje y son usados al momento de procesar el mensaje
 
