@@ -18,3 +18,6 @@ Modulo 10 Servicios Java RESTful
 
 Apendice A
   * [Anotaciones](Anotaciones)
+
+Apendice B
+  * [Default Data Type Bindings](Anotaciones)
