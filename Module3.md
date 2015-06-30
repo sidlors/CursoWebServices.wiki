@@ -152,6 +152,18 @@ APIs, SAX and DOM.
 
 >Note:To synopsize, StAX provides a standard, bidirectionalpull parserinterface for streaming XML processing, offering a simpler programming model than SAX and more efficient memory management than DOM. StAX enables developers to parse and modify XML streams as events, and to extend XML information models to allow application-specific additions. More detailed comparisons of StAX with several alternative APIs are provided below, in “Comparing StAX to Other JAXPAPIs.”
 
+###Streaming Versus DOM
+
+Generally speaking, there are two programming models for working with XML infosets: documentstreamingand thedocument object model(DOM).
+
+The DOM model involves creating in-memory objects representing an entire document tree and the complete infoset state for an XML document. Once in memory, DOM trees can be navigated freely and parsed arbitrarily, and as such
+provide maximum flexibility for developers. 
+
+However the cost of this flexibility is a potentially large memory footprint and significant processor requirements, as the entire representation of the document must be held in memory as objects for the duration of the document processing. This may not be an issue when working with small documents, but memory and processor requirements can escalate quickly with document size.
+
+Streaming models for XML processing are particularly useful when your application has strict memory limitations
+
+
 
 ### SAAJ Client
 
