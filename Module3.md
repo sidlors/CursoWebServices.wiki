@@ -50,10 +50,14 @@ soap:encodingStyle="http://www.w3.org/2001/12/soap-encoding">
 
 ##WSDL
 
-WSDL assists service clients that need to know how to bind a service automatically. A service contract must be established between the service consumer and provider. A published WSDL describes in detail the contract, which may include messages, operations, bindings and locations of the service.
 
-When a Web Service is ready for use, its location and access are made known to external systems. 
-WSDL is based on the Interface Description Language (IDL), which describes the interface of a software component for other components to use. In RPC, a developer defines an interface of a component to be exposed to external applications that do not share the same language. 
+WSDL ayuda a los clientes de servicios que necesitan saber cómo enlazar un servicio automáticamente. Un contrato de servicio debe ser establecido entre el consumidor y el proveedor de servicio. 
+
+Un WSDL publicado describe en detalle el contrato, que puede incluir _messages, operations, bindings_ y _locations_ del servicio. Cuando un servicio web está listo para su uso, su ubicación y el acceso se da a conocer a los sistemas externos. WSDL está basado en el lenguaje de descripción de interfaz (IDL), que describe la interfaz de un componente de software para otros componentes a utilizar.
+
+En RPC, un desarrollador define una interfaz de un componente que se expone a las aplicaciones externas que no comparten el mismo lenguaje. 
+
+Una vez que se describe una interfaz, en la mayoría de los casos una herramienta ([wsimport]())es utilizada para generar stubs cliente y  stubs del lado  del servidor para usar. La aplicación de servidor utiliza la agrupación de servidor para su ejecución del servicio, mientras que la aplicación cliente utiliza el resguardo del cliente por su invocación de servicio.
 
 Once an interface is described, in most cases, a tool is used to generate client and server stubs for the client side and the server side, respectively, to use. The server application uses the server stub for its implementation of the service, while the client application uses the client stub for its service invocation.
 
