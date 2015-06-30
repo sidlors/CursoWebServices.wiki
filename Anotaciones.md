@@ -25,10 +25,8 @@ a Web service interface.<p><strong>Important:</strong></p>
 <p>• A Java class that implements a Web service must
 specify either the @WebService or @WebServiceProvider annotation.
 Both annotations cannot be present.</p>
-<p>This annotation is applicable
-on a client or server SEI or a server endpoint implementation class.</p>
-<p>•
-If the annotation references an SEI through the <samp class="codeph">endpointInterface</samp> attribute,
+<p>This annotation is applicable on a client or server SEI or a server endpoint implementation class.</p>
+<p>•If the annotation references an SEI through the <samp class="codeph">endpointInterface</samp> attribute,
 the SEI must also be annotated with the @WebService annotation. </p>
 <p>•
 See the exposing methods in SEI-based JAX-WS Web services information
@@ -95,7 +93,7 @@ service. The Web address is either relative or absolute. (String)</dd>
 that is a Web service operation.<p>Apply this annotation to methods
 on a client or server Service Endpoint Interface (SEI) or a server
 endpoint implementation class.</p>
-<div class="p"><img src="../../solaris.gif" alt="[Solaris]" width="61" height="13"> <img src="../../hpux.gif" alt="[HP-UX]" width="61" height="13"> <img src="../../ngfp7.gif" alt="[Fix Pack 7 or later]" width="61" height="13"> <div class="note"><img src="../../spn_gotcha.gif" alt="Avoid trouble" width="16" height="16">  <span class="notetitle">Avoid trouble:</span> <span>Beginning with Sun and HP JDK Version
+<div class="p"> <span class="notetitle">Avoid trouble:</span> <span>Beginning with Sun and HP JDK Version
 1.6 containing JAX-WS tooling Version 2.1.6, the behavior of the JAX-WS
 runtime environments and tooling has changed in how it determines
 which methods are exposed as Web services operations in an effort
