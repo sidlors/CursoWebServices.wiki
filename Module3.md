@@ -47,6 +47,7 @@ soap:encodingStyle="http://www.w3.org/2001/12/soap-encoding">
  
 </soap:Envelope>
 ```
+![](http://snag.gy/99xx2.jpg)
 
 ##WSDL
 
@@ -72,33 +73,26 @@ Abstract describen las operaciones que son independientes del modo en que  servi
 ![](http://snag.gy/qxcOR.jpg)
 
 
-The service interface is defined using the portType element. This element contains a list of operation elements that make up a Web Service. Each operation consists of one in and one out message, and optionally one fault message. All operations exchange messages between a client and a server. A message is an abstract data type that contains the data. 
+La interfaz de servicio se define utilizando el elemento __portType__. Este elemento contiene una lista de elementos de operación que conforman un servicio Web. Cada operación consiste en una entrada y una salida de mensajes, y opcionalmente, un mensaje de fallo. Todas las operaciones intercambian mensajes entre cliente y servidor. Un mensaje es un tipo abstracto que contiene los datos.
 
-Refer to listings 3-1 and 3-2 above, which highlight the elements of a basic WSDL document. The five 
-major components of the WSDL and their relationships are visible.
+
 
 ###\<types\> element
-All data types are defined inside this element types. Usually, the element types points to an external URL 
-that contains an XML schema which may contain other schemas. WSDL specification does not prohibit 
-the use of other type definition systems; however, it prefers the XML schema.
+
+Todos los tipos de datos se definen dentro de este \<types\>. Por lo general, los tipos de elementos apunta a un URL externo que contiene un esquema XML que puede contener otros esquemas. La especificación WSDL no prohíbe el uso de otros sistemas de tipo de definición; sin embargo, este se prefiere el esquema XML.
 
 ###\<message\> element
 
-A message element is an abstract data type describing the input and output of an operation. It consists 
-of parts that are linked to types. Each operation (@WebMethod) may contain three message types: input, 
-output, and fault. Each of these message types is unique throughout the entire WSDL document. Each 
-has a unique name. Inside each message, the parts define the actual types that are properly defined inside 
-the <types> element specifically (RPC style) or via a schema (Document style).
+Un elemento de \<message\> es un tipo de datos abstracto que describe la entrada y la salida de una operación. Se compone de partes que están vinculados a los types. Cada operación (@WebMethod) puede contener tres tipos de mensajes: de entrada, de salida, y de fallo. Cada uno de estos tipos de mensajes es único en todo el documento WSDL. Cada uno tiene un nombre único. Dentro de cada mensaje, las partes definen los tipos reales que son propiamente definidos de \<types\>, espeficicamente (RPC style) o por medio de un esquema (Document style).
 
 ###\<portType\> element
 
-The <portType> element consists of an abstract set of operations. These operations may be supported 
-by one or more endpoints. Operations are used to exchange messages between a service consumer and 
-the provider. Message exchange protocol can take one of the following patterns:
- * One-way – the service endpoint receives a message
- * Request-response – the service endpoint receives a message and sends a correlated message
- * Solicit-response – the service endpoint sends a message and receives a correlated message
- * Notification – the service endpoint sends a message
+El elemento \<portType\> consiste en un conjunto abstracto de las operaciones. Estas operaciones pueden ser soportadas por uno o más endpoints. Las operaciones se utilizan para el intercambio de mensajes entre un consumidor de servicios y el proveedor. Protocolo de intercambio de mensajes puede tomar uno de los siguientes patrones: 
+* _One-way_ - el extremo de servicio recibe un mensaje 
+* _Request-response_ - el extremo de servicio recibe un mensaje y envía un mensaje correlacionado 
+* _Solicit-response_ - el extremo de servicio envía un mensaje y recibe un mensaje correlacionado 
+* _Notification_ - el extremo de servicio envía un mensaje
+
 
 ###\<operation\> element
 
