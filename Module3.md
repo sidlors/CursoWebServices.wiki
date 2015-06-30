@@ -63,3 +63,24 @@ Los pasos para crear un cliente SOAP utilizando SAAJ son los siguientes:
 
 Un cliente SOAP puede ser escrito en Java con una comprensión básica de los mensajes SOAP. Un código de cliente de
 el servicio HelloWorld es como sigue.
+
+
+##WSDL
+
+WSDL assists service clients that need to know how to bind a service automatically. A service contract must be established between the service consumer and provider. A published WSDL describes in detail the contract, which may include messages, operations, bindings and locations of the service.
+
+When a Web Service is ready for use, its location and access are made known to external systems. 
+WSDL is based on the Interface Description Language (IDL), which describes the interface of a software component for other components to use. In RPC, a developer defines an interface of a component to be exposed to external applications that do not share the same language. 
+
+Once an interface is described, in most cases, a tool is used to generate client and server stubs for the client side and the server side, respectively, to use. The server application uses the server stub for its implementation of the service, while the client application uses the client stub for its service invocation.
+
+
+###WSDL structure
+
+
+WSDL consists of two parts: abstract interface and concrete implementation. While the abstract interface describes the operations and messages of a service, the concrete implementation part binds the abstract interface with a concrete network address. Thus, the two together comprise a service. 
+
+A WSDL is an XML document with a root element named definitions. The definition includes two parts: abstract and concrete. The abstract descriptions consist oftypes, message, andportType. The concrete part consists of binding, andservice.Abstract parts describe the operations that are independent of way in which the service will be implemented, while the concrete part specifies the protocol and location of the service where it can be invoked
+
+![](http://snag.gy/qxcOR.jpg)
+
