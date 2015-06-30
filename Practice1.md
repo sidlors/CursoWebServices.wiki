@@ -45,4 +45,13 @@ String name;
 if (args.length > 0) {
 name = args[0];
 } else {
+name = "No Name";
+}
+String response = port.sayHello(name);
+System.out.println(response);
+} catch(Exception e) {
+e.printStackTrace();
+}
+}
+}
 ```
