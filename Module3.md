@@ -16,7 +16,9 @@ sistema destino
 
 En lugar de utilizar HTTP para solicitar una página web desde un navegador, SOAP envía un mensaje XML a través de una petición HTTP y recibe una respuesta a través de una respuesta HTTP. 
 
-SOAP puede ser utilizado en un diferentes sistemas de mensajería y puede ser enviado a través de una variedad de protocolos, la prioridad de SOAP es llamadas a procedimientos remotos transportados a través de HTTP. Otros protocolos puedon ser, FTP y raw TCP/IP.
+SOAP puede ser utilizado en un diferentes sistemas de mensajería y puede ser enviado a través de una variedad de protocolos, la prioridad de SOAP es llamadas a procedimientos remotos transportados a través de HTTP. Otros protocolos pueden ser: _SMTP_, _FTP_ e incluso _Raw TCP/IP_.
+
+![](http://snag.gy/99xx2.jpg)
 
 Frameworks, como CORBA, DCOM, and Java RMI, Cumplen el mismo objetivo, pero los mensajes SOAP están escritos completamente en XML por lo que son lenguaje/plataforma independientes.
 
@@ -47,7 +49,7 @@ soap:encodingStyle="http://www.w3.org/2001/12/soap-encoding">
  
 </soap:Envelope>
 ```
-![](http://snag.gy/99xx2.jpg)
+
 
 ##WSDL
 
