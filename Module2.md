@@ -1,12 +1,12 @@
 #Using JAX-WS
 
-Objectives On completion of this module, you should:
-* Understand how to create web services using JAX-WS:
-  + Bottom-up, starting from Java classes
-  + Top-down, starting from WSDL descriptions
-* Understand how to deploy web services providers using JavaSE.
-* Understand how to create and deploy simple web services clients using JavaSE.
+Objetivos Al finalizar este módulo, usted debe: 
 
+* Comprender cómo crear servicios web utilizando JAX-WS: 
+  + Bottom-up, a partir de las clases de Java 
+  + Top-down, a partir de las descripciones WSDL 
+* Entender cómo implementar los proveedores de servicios web utilizando JavaSE. 
+* Entender cómo crear y desplegar clientes de servicios web sencillas utilizando JavaSE.
 
 ____________________________________________________________________________
 
@@ -77,16 +77,17 @@ WSDL la naturaleza de un Web Service permitiendo identificar el formato de mensa
 
 ###Java API for XML Web Services (JAX-WS):
 
-* Is a technology for building web services and clients that communicate using XML
-* Supports message-oriented and RPC-oriented web services
-  + even RESTful web services, with a bit of work...
-* Relies heavily on the use of annotations
-* Supports WS-I Basic Profile 1.1
-* Hides the complexity of SOAP interaction from the developer
-* Generate web service artifacts using the information contained in a WSDL file
-* Create service endpoint interface (SEI) or value classes as Java source files, and then use them as inputs to generate the associated WSDL descriptor and other portable artifacts
 
-In either case, JAX-WS generates the majority of theinfrastructure code required by the service.
+* Es una tecnología para la creación de servicios web y clientes que se comunican mediante XML 
+* Soporta servicios web orientados a mensajes y orientadas a RPC  
+    + incluso servicios web RESTful, con un poco de trabajo ... 
+* Se basa en gran medida en el uso de anotaciones 
+* Soporta WS -I Perfil básico 1.1 
+* Oculta la complejidad de la interacción de SOAP desde el desarrollador 
+* Generar artefactos web de servicios utilizando la información contenida en un archivo WSDL 
+* Crear interfaz de punto final de servicio (SEI) o clases de valor como archivos fuente de Java, y luego los utilizan como insumos para generar el descriptor WSDL asociado y otros artefactos portátiles
+
+ En cualquier caso, JAX-WS genera la mayor parte del código de infraestructura requerida por el servicio.
 
 ###JAX-WS Artifacts Sun Services
 
@@ -94,19 +95,19 @@ In either case, JAX-WS generates the majority of theinfrastructure code required
 
 ###Advanced Features of JAX-WS
 
-* Provides a flexible plug-in framework for message processing modules called handlers
-* Provides JAX-WS SOAP binding and JAX-WS XML/HTTP binding
-* Provides Dispatch API for those web service client applications which work at the XML message level
-* Provides support for asynchronous interactions
-* Provides support for stateful interactions
+* Proporciona un marco plug-in flexible para módulos de procesamiento de mensajes llamados controladores
+* Proporciona bindings JAX-WS SOAP y JAX-WS XML / HTTP bindings
+* Proporciona Dispatch API para aquellas aplicaciones de cliente de servicios web que trabajan a nivel de mensaje XML
+* Proporciona soporte para las interacciones asíncronas
+* Proporciona soporte para las interacciones con estado
 
 
 ###Creating a Web Service Using JAX-WS Bottom-Up Approach
 
 Starting from a Java class:
 
-* For creating a web service that exposes the functionality of an existing application or creating from scratch.
-* When you start with a suite of application components, generate the necessary web service descriptive and infrastructure files based on the functionality provided by the existing components.
+* Para crear un servicio web que expone la funcionalidad de una aplicación existente o crear desde cero.
+* Cuando comenzamos con un conjunto de componentes de la aplicación, generar los archivos de servicios web necesaria descriptivos y de infraestructura basados en la funcionalidad proporcionada por los componentes existentes.
 
 ![](http://snag.gy/XYUYB.jpg)
 
@@ -136,18 +137,17 @@ public class AirportManager {
 ```
 ###JAX-WS Requirements
 
-Requirements on the Java Class
-
-* Must be annotated with javax.ws.WebService
-* Must not be declared final
-* Must not be abstract
-* Must have a default public constructor
-* Must not have a finalize method
-* Must be public By default, every public method in the class will be part of the web service.
-* must not be static or final
-* must have JAXB-compatible parameters and return types
-   + Parameters and return types must not implement the java.rmi.Remote interface.
-* The implementing class may use thejavax.annotation.PostConstructor javax.annotation.PreDestroyannotations on its methods for lifecycle event callbacks.The @PostConstruct method is called by the container before the implementing class begins responding to web service clients.
+Requisitos en el Java Class 
+* Debe ser anotado con javax.ws.WebService 
+* No debes estar declaradas final 
+* No debe ser abstracta 
+* Debe tener un constructor público predeterminado 
+* No debe tener un método finalize 
+* Debe ser público De manera predeterminada, cada método público en la clase será parte del servicio web. 
+* No debe ser estática o final 
+* Debe tener parámetros compatibles con [JAXB]() y volver tipos 
+   + Parámetros y tipos de retorno no debe implementar la interfaz java.rmi.Remote. 
+* La clase que implementa pueden utilizar thejavax.annotation.PostConstructor javax.annotation.PreDestroyannotations sobre sus métodos para el evento del ciclo de vida método callbacks.ThePostConstruct es llamado por el contenedor antes de la clase que implementa comienza a responder a clientes de servicios web.
 
 ##Generating Portable Artifacts
 ###WSDL Description and Supporting Files
@@ -350,6 +350,7 @@ private PassengerDAO dao = new PassengerDAO();
 }
 ```
 ###Customizing Generated Code
+
 * Just as in the Java-to-WSDL scenario, one can customize:
   + the package name where generated classes will be placed
   + the name for the type generated for a WS port
@@ -428,42 +429,42 @@ public long addPassenger(String firstName, String lastName) {
  return dao.add(null, newPassenger ).getId();
 }
 ```
+___________________________
 
-##Comparing Development Approaches
+##Comparación de los enfoques de desarrollo
 
-* Each of the development approaches has benefits and costs, and is best suited to specific scenarios.
-* You should decide on a specific development approach based on the needs of the development effort.
+* Cada uno de los enfoques de desarrollo tiene beneficios y costos, y es el más adecuado para escenarios específicos.
+* Usted debe decidir sobre un enfoque de desarrollo específico basado en las necesidades del esfuerzo de desarrollo.
 
-Strong Typing for Web Services A benefit of the top-down approach Fully worked WSDL can specify data and message
-types to fine granularity, using the full power of XML schema and allowing clients as well as servers to validate message content locally as follows:
+Typing fuerte para Servicios Web Una ventaja del enfoque de Top-Down totalmente trabajó WSDL puede especificar los datos y mensaje tipos de granularidad fina, utilizando todo el poder de esquema XML y permite a los clientes, así como servidores para validar el contenido del mensaje a nivel local de la siguiente manera:
 
-* When you generate Java from WSDL, you can map strong XML types to Java and validate those types using generated code.
-* When you generate WSDL from Java, the generated types are weaker.
+* Cuando se genera Java desde WSDL, puede asignar fuertes tipos XML a Java y validar esos tipos con el código generado.
+* Al generar WSDL de Java, los tipos generados son más débiles.
 
-###Benefits of a Bottom-Up Approach
+### Beneficios de un enfoque Bottom-Up
 
-When you provide a web service interface to an existing enterprise application, you should work from Java code:
+Al proporcionar una interfaz de servicio web para una aplicación empresarial existente, usted debe trabajar desde el código de Java:
 
-* You can use the quickest development path.
-* It is a natural approach, especially when business logic has already been implemented.
-* You can map existing domain models directly to WSDL with little effort.
-* You can re-use a service facade as a mediator to the domain logic for other types of applications and clients.
+* Puede utilizar el camino de desarrollo más rápido.
+* Se trata de un enfoque natural, especialmente cuando la lógica de negocio ya ha sido implementado.
+* Puede asignar modelos de dominio existentes directamente a WSDL con poco esfuerzo.
+* Se puede volver a utilizar una fachada servicio como mediador a la lógica de dominio para otros tipos de aplicaciones y clientes.
 
-###Benefits of a Top-Down Approach
+### Beneficios de un enfoque de top-down
 
-Working from WSDL provides the following advantages:
+Trabajando a partir de WSDL proporciona las siguientes ventajas:
 
-* WSDL is better suited when the service developer is not also the author of the service.
-* The strong typing is shared using the WSDL file itself.
-* Interoperability is easier to achieve.
-* Serializable types are expressed first in the XML schema and then mapped to one or more program languages and object models.
-* Client-side validation is easier to implement.
+* WSDL es más adecuado cuando el desarrollador de servicio no es también el autor del servicio.
+* La fuerte tipificación se comparte con el archivo WSDL en sí.
+* La interoperabilidad es más fácil de lograr.
+* Tipos serializables se expresan primero en el esquema XML y luego asignada a uno o más lenguajes de programación y modelos de objetos.
+* Validación del lado del cliente es más fácil de implementar.
 
-###Deploying POJO WS Providers
+### Implementación POJO WS Proveedores
 
-There are two ways to deploy a POJO Web Service Provider:
+Hay dos formas de implementar un proveedor de servicios Web POJO:
 
-* Use the Endpoint machinery in JAX-WS on JavaSE
-* Rely on a web container that includes support for JAX-WS
+* Utilice la maquinaria Punto en JAX-WS en JavaSE
+* Confíe en un contenedor web que incluye soporte para JAX-WS
 
-
+________________
