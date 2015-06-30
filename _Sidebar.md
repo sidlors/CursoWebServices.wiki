@@ -20,4 +20,4 @@ Apendice A
   * [Anotaciones](Anotaciones)
 
 Apendice B
-  * [Default Data Type Bindings](Anotaciones)
+  * [Default Data Type Bindings](DataTypeBindings)
