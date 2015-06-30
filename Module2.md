@@ -322,18 +322,11 @@ wsimport PassengerManagerService.wsdl
 ###Generated Java SEI
 
 ```java
-package com.example.generated;
-@WebService(name = "PassengerManager",
-targetNamespace = "urn://Traveller/")
+  package com.example.generated;
+  @WebService(name = "PassengerManager",  targetNamespace = "urn://Traveller/")
 public interface PassengerManager {
-@WebMethod
-public long addPassenger(
-@WebParam(name = "firstName",
-targetNamespace = "urn://Traveller/")
-String firstName,
- @WebParam(name = "lastName",
- targetNamespace = "urn://Traveller/")
- String lastName);
+  @WebMethod public long addPassenger( @WebParam(name = "firstName",targetNamespace = "urn://Traveller/")
+  String firstName,  @WebParam(name = "lastName",  targetNamespace = "urn://Traveller/")  String lastName);
 }
 ```
 
