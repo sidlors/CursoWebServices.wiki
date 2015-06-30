@@ -134,6 +134,23 @@ Con JAXB podemos
 
 ###XML Schema
 
+* XML Schema is an XML-based alternative to DTD.
+
+* XML Schemas are much more powerful than DTDs.
+
+* The XML Schema language is also referred to as XML Schema Definition (XSD).
+
+* XML Schemas Support Data Types One of the greatest strength of XML Schemas is the support for data types.
+
+With support for data types:
+
+* It is easier to describe allowable document content
+* It is easier to validate the correctness of data
+* It is easier to work with data from a database
+* It is easier to define data facets (restrictions on data)
+* It is easier to define data patterns (data formats)
+* It is easier to convert data between different data types
+
 
 ##Streaming API for XML
 
