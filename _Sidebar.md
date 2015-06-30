@@ -4,7 +4,7 @@ Modulo 1 Presentacion
 Modulo 2 Servicios Java SOAP 
    * [Modulo 2](Module2)
 
-Modulo 3 Soap, WSDL, JABX
+Modulo 3 Soap, WSDL, JAXB
    * [Modulo 3](Module3)
 
 Practica 1
