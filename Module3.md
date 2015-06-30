@@ -150,6 +150,8 @@ The primary goal of the StAX API is to give “parsing control to the programmer
 the next event (pull the event) and allows state to be stored in procedural fashion.” StAX was created to address limitations in the two most prevalent parsing
 APIs, SAX and DOM.
 
+>Note:To synopsize, StAX provides a standard, bidirectionalpull parserinterface for streaming XML processing, offering a simpler programming model than SAX and more efficient memory management than DOM. StAX enables developers to parse and modify XML streams as events, and to extend XML information models to allow application-specific additions. More detailed comparisons of StAX with several alternative APIs are provided below, in “Comparing StAX to Other JAXPAPIs.”
+
 
 ### SAAJ Client
 
@@ -166,4 +168,3 @@ Los pasos para crear un cliente SOAP utilizando SAAJ son los siguientes:
 
 Un cliente SOAP puede ser escrito en Java con una comprensión básica de los mensajes SOAP. Un código de cliente de
 el servicio HelloWorld es como sigue.
-
