@@ -48,6 +48,17 @@ soap:encodingStyle="http://www.w3.org/2001/12/soap-encoding">
 </soap:Envelope>
 ```
 
+###JAXB
+
+Con JAXB podemos
+* Generate JAXB Java classes from an XML schema
+* Use schema-derived JAXB classes to unmarshal and marshal XML content in a Java application
+* Create a Java content tree from scratch using schema-derived JAXB classes
+* Validate XML content during unmarshalling and at runtime
+* Customize JAXB schema-to-Java bindings
+
+
+
 ### SAAJ Client
 
 Un _SOAP with Attachment API for Java_ (SAAJ) permite un tamaño reducido y soporte para datos binarios; sin embargo, es difícil trabajar con en varios formatos de datos binarios. 
