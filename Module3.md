@@ -120,6 +120,9 @@ Un servicio con múltiples puertos es posible; Por lo tanto, la elección se dej
 
 ![](http://snag.gy/zoQUs.jpg)
 
+
+![](http://snag.gy/z811V.jpg)
+
 ###JAXB
 
 Con JAXB podemos
