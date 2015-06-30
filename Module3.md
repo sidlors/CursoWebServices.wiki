@@ -97,6 +97,7 @@ El elemento \<portType\> consiste en un conjunto abstracto de las operaciones. E
 * _Solicit-response_ - el extremo de servicio envía un mensaje y recibe un mensaje correlacionado 
 * _Notification_ - el extremo de servicio envía un mensaje
 
+![](http://snag.gy/KQvUl.jpg)
 
 ###\<operation\> element
 
