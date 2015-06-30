@@ -223,6 +223,7 @@ Requirements on the Java Class
 * must not be static or final
 * must have JAXB-compatible parameters and return types
    + Parameters and return types must not implement the java.rmi.Remote interface.
+* The implementing class may use thejavax.annotation.PostConstructor javax.annotation.PreDestroyannotations on its methods for lifecycle event callbacks.The @PostConstruct method is called by the container before the implementing class begins responding to web service clients.
 
 ##Generating Portable Artifacts
 ###WSDL Description and Supporting Files
@@ -540,6 +541,5 @@ There are two ways to deploy a POJO Web Service Provider:
 
 * Use the Endpoint machinery in JAX-WS on JavaSE
 * Rely on a web container that includes support for JAX-WS
-
 
 
