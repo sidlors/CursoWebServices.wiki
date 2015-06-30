@@ -123,6 +123,23 @@ Un servicio con múltiples puertos es posible; Por lo tanto, la elección se dej
 
 ![](http://snag.gy/z811V.jpg)
 
+###XML Schema
+
+* XML Schema es una alternativa basada en XML de DTD. 
+* Los esquemas XML son mucho más poderosas que los DTD. 
+* El lenguaje de esquema XML también se conoce como definición de esquemas XML (XSD). 
+* Tipos de datos Soporte esquemas XML 
+
+Una de la mayor fortaleza de esquemas XML es el apoyo a los tipos de datos. Con soporte para tipos de datos: 
+
+* Es más fácil describir el contenido del documento admisible 
+* Es más fácil para validar la exactitud de los datos 
+* Es más fácil trabajar con los datos en una base de datos 
+* Es más fácil definir las facetas de datos (restricciones a los datos) 
+* Es más fácil para definir patrones de datos (formatos de datos) 
+* Es más fácil para convertir datos entre diferentes tipos de datos
+
+
 ###JAXB
 
 Con JAXB podemos
@@ -132,24 +149,6 @@ Con JAXB podemos
 * Validate XML content during unmarshalling and at runtime
 * Customize JAXB schema-to-Java bindings
 
-###XML Schema
-
-* XML Schema is an XML-based alternative to DTD.
-
-* XML Schemas are much more powerful than DTDs.
-
-* The XML Schema language is also referred to as XML Schema Definition (XSD).
-
-* XML Schemas Support Data Types One of the greatest strength of XML Schemas is the support for data types.
-
-With support for data types:
-
-* It is easier to describe allowable document content
-* It is easier to validate the correctness of data
-* It is easier to work with data from a database
-* It is easier to define data facets (restrictions on data)
-* It is easier to define data patterns (data formats)
-* It is easier to convert data between different data types
 
 
 ##Streaming API for XML
