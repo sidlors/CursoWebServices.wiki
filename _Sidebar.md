@@ -21,3 +21,6 @@ Apendice A
 
 Apendice B
   * [Default Data Type Bindings](DataTypeBindings)
+
+Apendice C
+  * [wsimport](wsimport)
