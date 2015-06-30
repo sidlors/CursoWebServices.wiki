@@ -69,7 +69,7 @@ WSDL se compone de dos partes: la interfaz abstracta y concreta. Mientras que la
 
 Un WSDL es un documento XML con un elemento raíz llamado definitions. 
 
-**definitions** incluye dos partes: [abstract](WSDL-parte-abstracta) y [concrete](WSDL-implementacion-concreta). Las descripciones abstractas consisten en types, message, y portType. La parte concreta se compone de binding y service. 
+**definitions** incluye dos partes: [abstract](#wsdl-parte-abstracta) y [concrete](#wsdl-implementacion-concreta). Las descripciones abstractas consisten en types, message, y portType. La parte concreta se compone de binding y service. 
 
 Abstract describen las operaciones que son independientes del modo en que  servicio sera implementado, mientras que la parte de concrete especifica el protocolo y la ubicación del servicio donde puede ser invocado
 
@@ -104,28 +104,19 @@ Un servicio puede tener una o más operaciones (o métodos). Cada operación se 
 
 ##WSDL implementación concreta
 
-El elemento <binding> del WSDL conecta la interfaz abstracta WSDL para la implementación concreta. En esta sección, vamos a prestar atención específica al elemento <binding>, donde la conexión se lleva a cabo.
-Esto, de alguna manera, <binding> es el elemento central de toda la especificación WSDL. Aquí es donde los dos mundos se encuentran.
-
-The <binding> element of the WSDL connects the WSDL abstract interface to concrete implementation. 
-In this section, we will pay specific attention to the <binding> element where the connection takes place. 
-Thus, in some way, <binding> is the central element of the entire WSDL specification. This is where the 
-two worlds meet.
+El elemento \<binding\> del WSDL conecta la interfaz abstracta WSDL para la implementación concreta. En esta sección, vamos a prestar atención específica al elemento \<binding\>, donde la conexión se lleva a cabo. Esto, de alguna manera, \<binding\> es el elemento central de toda la especificación WSDL. Aquí es donde los dos "mundos" se encuentran.
 
 ###\<binding\> element
 
-Binding maps \<portType\> to a implementation specified in the <service> element. From listing 3-1, \<portType\> HelloWorld is bound to <port> HelloWorldPort inside the \<service\> element. The implementation of HelloWorld is SOAP over HTTP (\<soap:binding\>). SOAP specifies data formats and HTTP is a specific protocol to be used for the service offering.
+Binding mapea \<portType\> a una aplicación especificada en el elemento \<service\>.  \<portType\> HelloWorld está referido a \<port\> HelloWorld dentro del elemento \<service\> . La implementación de HelloWorld es SOAP a través de HTTP (\<soap:binding\>). SOAP especifica los formatos de datos y HTTP es un protocolo específico que se utilizará para la oferta de servicios.
 
-Binding does not specify any particular language in its implementation. The way in which the service is implemented is beyond the scope of the WSDL. 
+Binding  no especifica ningún idioma en particular en su implementación. La forma en que se implementa el servicio está más allá del alcance de la WSDL.
 
 ###\<service\> element
-A service is a collection of network-specific addresses (\<port\>) where the service may be rendered. \<port\> and \<portType\> are linked via a \<binding\> element. The connection is critical for runtime dynamic binding between the service consumers and providers.
 
-The \<port\> element describes the network address that enables a service consumer to interact with the service being offered. A service with multiple ports is possible; thus, the choice is left to the consumer. 
+Un \<service\> es una colección de direcciones específicas de red (\<port\>) donde el servicio puede ser despachado. \<port\> y \<portType\> están vinculados a través de un elemento \<binding\. El elemento \<port\> describe la dirección de red que permite a un consumidor de servicios de interactuar con el servicio que se ofrece. 
 
-In the sample WSDL, only one port is provided and its location is specified as http://localhost:9999/javaws/hello. Note that the host name and port number can be modified at runtime to point to whichever server is hosting the service.
-
-The following describes the linkages between the major elements of a WSDL.
+Un servicio con múltiples puertos es posible; Por lo tanto, la elección se deja al consumidor.
 
 ![](http://snag.gy/zoQUs.jpg)
 
