@@ -48,44 +48,6 @@ soap:encodingStyle="http://www.w3.org/2001/12/soap-encoding">
 </soap:Envelope>
 ```
 
-###JAXB
-
-Con JAXB podemos
-* Generate JAXB Java classes from an XML schema
-* Use schema-derived JAXB classes to unmarshal and marshal XML content in a Java application
-* Create a Java content tree from scratch using schema-derived JAXB classes
-* Validate XML content during unmarshalling and at runtime
-* Customize JAXB schema-to-Java bindings
-
-###XML Schema
-
-
-### SAAJ Client
-
-Un _SOAP with Attachment API for Java_ (SAAJ) permite un tamaño reducido y soporte para datos binarios; sin embargo, es difícil trabajar con en varios formatos de datos binarios. 
-
-A diferencia del ejemplo en el capítulo anterior donde se escribio el código de cliente que utilizando JAX-RPC, ahora escribiendo un cliente SAAJ puede ser laborioso. 
-
-Los pasos para crear un cliente SOAP utilizando SAAJ son los siguientes:
-  1. Crear un mensaje SOAP que incluye un encabezado SOAP y el cuerpo SOAP.
-  2. Añada los elementos necesarios en el encabezado SOAP y el cuerpo SOAP.
-  3. Crear una conexión SOAP (URL).
-  4. Envíe el mensaje SOAP al servidor SOAP.
-  5. Proceso el mensaje de respuesta.
-
-Un cliente SOAP puede ser escrito en Java con una comprensión básica de los mensajes SOAP. Un código de cliente de
-el servicio HelloWorld es como sigue.
-
-###Streaming API for XML (StAX)
-
-This chapter focuses on the Streaming API for XML (StAX), a streaming Java-based, event-driven, pull-parsing API for reading and writing XML documents. StAX enables you to create bidrectional XML parsers that are fast, relatively easy to program, and have a light memory footprint.
-
-StAX provides is the latest API in the JAXP family, and provides an alternative to SAX, DOM, TrAX, and DOM for developers looking to do high-performance stream filtering, processing, and modification, particularly with low memory and limited extensibility requirements.
-
-The primary goal of the StAX API is to give “parsing control to the programmer by exposing a simple iterator based API. This allows the programmer to ask for
-the next event (pull the event) and allows state to be stored in procedural fashion.” StAX was created to address limitations in the two most prevalent parsing
-APIs, SAX and DOM.
-
 ##WSDL
 
 WSDL assists service clients that need to know how to bind a service automatically. A service contract must be established between the service consumer and provider. A published WSDL describes in detail the contract, which may include messages, operations, bindings and locations of the service.
@@ -163,3 +125,45 @@ In the sample WSDL, only one port is provided and its location is specified as h
 The following describes the linkages between the major elements of a WSDL.
 
 ![](http://snag.gy/zoQUs.jpg)
+
+###JAXB
+
+Con JAXB podemos
+* Generate JAXB Java classes from an XML schema
+* Use schema-derived JAXB classes to unmarshal and marshal XML content in a Java application
+* Create a Java content tree from scratch using schema-derived JAXB classes
+* Validate XML content during unmarshalling and at runtime
+* Customize JAXB schema-to-Java bindings
+
+###XML Schema
+
+
+##Streaming API for XML
+
+###Streaming API for XML (StAX)
+
+This chapter focuses on the Streaming API for XML (StAX), a streaming Java-based, event-driven, pull-parsing API for reading and writing XML documents. StAX enables you to create bidrectional XML parsers that are fast, relatively easy to program, and have a light memory footprint.
+
+StAX provides is the latest API in the JAXP family, and provides an alternative to SAX, DOM, TrAX, and DOM for developers looking to do high-performance stream filtering, processing, and modification, particularly with low memory and limited extensibility requirements.
+
+The primary goal of the StAX API is to give “parsing control to the programmer by exposing a simple iterator based API. This allows the programmer to ask for
+the next event (pull the event) and allows state to be stored in procedural fashion.” StAX was created to address limitations in the two most prevalent parsing
+APIs, SAX and DOM.
+
+
+### SAAJ Client
+
+Un _SOAP with Attachment API for Java_ (SAAJ) permite un tamaño reducido y soporte para datos binarios; sin embargo, es difícil trabajar con en varios formatos de datos binarios. 
+
+A diferencia del ejemplo en el capítulo anterior donde se escribio el código de cliente que utilizando JAX-RPC, ahora escribiendo un cliente SAAJ puede ser laborioso. 
+
+Los pasos para crear un cliente SOAP utilizando SAAJ son los siguientes:
+  1. Crear un mensaje SOAP que incluye un encabezado SOAP y el cuerpo SOAP.
+  2. Añada los elementos necesarios en el encabezado SOAP y el cuerpo SOAP.
+  3. Crear una conexión SOAP (URL).
+  4. Envíe el mensaje SOAP al servidor SOAP.
+  5. Proceso el mensaje de respuesta.
+
+Un cliente SOAP puede ser escrito en Java con una comprensión básica de los mensajes SOAP. Un código de cliente de
+el servicio HelloWorld es como sigue.
+
