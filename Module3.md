@@ -59,15 +59,15 @@ En RPC, un desarrollador define una interfaz de un componente que se expone a la
 
 Una vez que se describe una interfaz, en la mayoría de los casos una herramienta ([wsimport]())es utilizada para generar stubs cliente y  stubs del lado  del servidor para usar. La aplicación de servidor utiliza la agrupación de servidor para su ejecución del servicio, mientras que la aplicación cliente utiliza el resguardo del cliente por su invocación de servicio.
 
-Once an interface is described, in most cases, a tool is used to generate client and server stubs for the client side and the server side, respectively, to use. The server application uses the server stub for its implementation of the service, while the client application uses the client stub for its service invocation.
-
-
 ###WSDL structure
 
 
-WSDL consists of two parts: abstract interface and concrete implementation. While the abstract interface describes the operations and messages of a service, the concrete implementation part binds the abstract interface with a concrete network address. Thus, the two together comprise a service. 
+WSDL se compone de dos partes: la interfaz abstracta y aplicación concreta. Mientras que la interfaz abstracta describe las operaciones y mensajes de un servicio, la parte aplicación concreta se une la interfaz abstracta con una dirección de red concreto. Por lo tanto, los dos juntos comprenden un servicio.
 
-A WSDL is an XML document with a root element named definitions. The definition includes two parts: abstract and concrete. The abstract descriptions consist oftypes, message, andportType. The concrete part consists of binding, andservice.Abstract parts describe the operations that are independent of way in which the service will be implemented, while the concrete part specifies the protocol and location of the service where it can be invoked
+Un WSDL es un documento XML con un elemento raíz llamado definitions. definitions incluye dos partes: abstract y concrete. Las descripciones abstractas consisten en types, message, y portType. La parte concreta se compone de binding y service. 
+
+Abstract describen las operaciones que son independientes del modo en que  servicio sera implementado, mientras que la parte de concrete especifica el protocolo y la ubicación del servicio donde puede ser invocado
+
 
 ![](http://snag.gy/qxcOR.jpg)
 
