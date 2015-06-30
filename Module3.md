@@ -84,3 +84,62 @@ A WSDL is an XML document with a root element named definitions. The definition 
 
 ![](http://snag.gy/qxcOR.jpg)
 
+
+The service interface is defined using the portType element. This element contains a list of operation elements that make up a Web Service. Each operation consists of one in and one out message, and optionally one fault message. All operations exchange messages between a client and a server. A message is an abstract data type that contains the data. 
+
+Refer to listings 3-1 and 3-2 above, which highlight the elements of a basic WSDL document. The five 
+major components of the WSDL and their relationships are visible.
+
+###<types> element
+All data types are defined inside this element types. Usually, the element types points to an external URL 
+that contains an XML schema which may contain other schemas. WSDL specification does not prohibit 
+the use of other type definition systems; however, it prefers the XML schema.
+
+###<message> element
+
+A message element is an abstract data type describing the input and output of an operation. It consists 
+of parts that are linked to types. Each operation (@WebMethod) may contain three message types: input, 
+output, and fault. Each of these message types is unique throughout the entire WSDL document. Each 
+has a unique name. Inside each message, the parts define the actual types that are properly defined inside 
+the <types> element specifically (RPC style) or via a schema (Document style).
+
+###<portType> element
+
+The <portType> element consists of an abstract set of operations. These operations may be supported 
+by one or more endpoints. Operations are used to exchange messages between a service consumer and 
+the provider. Message exchange protocol can take one of the following patterns:
+ * One-way – the service endpoint receives a message
+ * Request-response – the service endpoint receives a message and sends a correlated message
+ * Solicit-response – the service endpoint sends a message and receives a correlated message
+ * Notification – the service endpoint sends a message
+
+###<operation> element
+
+A service may have one or more operations (or methods). Each operation is independently defined with 
+one input message, one output message, and an optional fault message. These messages are defined using 
+the message element. Similar to a Java class definition, each operation defines a behavior of a service.
+
+###WSDL Implementation
+
+The <binding> element of the WSDL connects the WSDL abstract interface to concrete implementation. 
+In this section, we will pay specific attention to the <binding> element where the connection takes place. 
+Thus, in some way, <binding> is the central element of the entire WSDL specification. This is where the 
+two worlds meet.
+
+###<binding> element
+
+Binding maps <portType> to a implementation specified in the <service> element. From listing 3-1, <portType> HelloWorld is bound to <port> HelloWorldPort inside the <service> element. The implementation of HelloWorld is SOAP over HTTP (<soap:binding>). SOAP specifies data formats and HTTP is a specific protocol to be used for the service offering.
+
+Binding does not specify any particular language in its implementation. The way in which the service is implemented is beyond the scope of the WSDL. 
+
+###<service> element
+A service is a collection of network-specific addresses (<port>) where the service may be rendered. <port> and <portType> are linked via a <binding> element. The connection is critical for runtime dynamic binding between the service consumers and providers.
+
+The <port> element describes the network address that enables a service consumer to interact with the service being offered. A service with multiple ports is possible; thus, the choice is left to the consumer. 
+
+In the sample WSDL, only one port is provided and its location is specified as http://localhost:9999/javaws/hello. Note that the host name and port number can be modified at runtime to point to whichever server is hosting the service.
+
+The following describes the linkages between the major elements of a WSDL.
+
+![](http://snag.gy/zoQUs.jpg)
+
