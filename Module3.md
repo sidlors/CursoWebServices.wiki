@@ -23,9 +23,9 @@ SOAP puede ser utilizado en un diferentes sistemas de mensajería y puede ser en
 Frameworks, como CORBA, DCOM, and Java RMI, Cumplen el mismo objetivo, pero los mensajes SOAP están escritos completamente en XML por lo que son lenguaje/plataforma independientes.
 
 SOAP tiene sus reglas propias de espacio de nombres, schema XML y procesamiento. Un mensaje SOAP es análogo a un sobre utilizado en el servicio postal. Un mensaje SOAP contiene datos XML. Espacios de nombres XML se utilizan para mantener los elementos SOAP específicos separado. Un mensaje de SOAP tiene una declaración XML, que indica la versión de XML y el formato:
-
+```xml
 < ?xml version=”1.0″ encoding=”UTF”?>
-
+```
 Si se utiliza una declaración XML, la versión de XML debe ser 1.0 y la codificación debe ser UTF-8 o UTF 16. Si la codificación no está presente, el mensaje SOAP se basa en XML 1.0 y la codificación UTF-8. la declaración XML no es obligatorio.
 
 Ejemplo: 
