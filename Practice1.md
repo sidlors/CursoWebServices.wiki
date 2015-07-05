@@ -1,3 +1,25 @@
+JAX-WS provides the  wsgen and  wsimport command-line tools to generate portable artifacts for JAX-WS web services. When creating JAX-WS web services, you can start with either a WSDL file or an implementation bean class.
+
+If you start with an  implementation bean class, use the  wsgen command-line tool to generate all the web services provider artifacts, including a WSDL file if requested.
+
+If you start with a  WSDL file , use the  wsimport command-line tool to generate all the web services artifacts for either the server or the client. The  wsimport command-line tool processes the WSDL file with schema definitions to generate the portable artifacts, which include the service class, the service endpoint interface class, and the JAXB 2.1 classes for the corresponding XML schema.
+The wsimport tool generates JAX-WS portable artifacts, such as:
+
+1. Service Endpoint Interface (SEI)
+1. Service
+1. Exception class mapped from  wsdl:fault (if any)
+1. Async Reponse Bean derived from response  wsdl:message (if any)
+1. JAXB generated value types (mapped Java classes from schema types)
+
+Multiple JAX-WS and JAXB binding files can be specified using  -b option and they can be used to customize various things like package names, bean names, etc.
+Example:
+
+>wsimport -p stockquote http://java.boot.by/StockQuote?wsdl
+
+This will generate the Java artifacts and compile them by importing the  http://java.boot.by/StockQuote?wsd
+
+_______________________________________________________________________________
+
 When invoking the remote methods on the stub, the client performs these steps:
 
 1. Uses thejavax.xml.ws.WebServiceRefannotation to declare a reference to a web service.WebServiceRefuses the wsdlLocationelement to specify the URI of the deployed service’s WSDL file.
