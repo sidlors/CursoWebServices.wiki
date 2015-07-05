@@ -1,4 +1,14 @@
 ##Bienvenido al curso Java Web Services.
+
+###¿Cómo me llamo?
+###¿Dónde trabajo? ¿Cuál es mi puesto o rol?
+###¿Cuál ha sido mi experiencia con Java?
+###¿Cuál es mi expectativa del Curso?
+
+
+![Dukes](http://snag.gy/LxD1C.jpg)
+
+
 ###Objetivos Oficiales de la certificación 
 [Java EE 6 Web Services Developer Certified Expert](http://education.oracle.com/pls/web_prod-plq-dad/db_pages.getpage?page_id=5001&get_params=p_exam_id:1Z0-897&p_org_id=&lang=)
 
