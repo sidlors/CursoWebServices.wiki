@@ -1,10 +1,10 @@
-###WS-I
+###WS-I (Web Services Interoperability)
 
 Dentro de la arquitectura SOA para la implementación de Servicios Web, la interoperabilidad es tal vez el principio más importante. Como método de implementación de SOA, Web Services debe ofrecer importantes beneficios de interoperabilidad, y permitir la ejecución de servicios Web distribuidos en múltiples plataformas de software y arquitecturas de hardware.
 
 [WS-I Basic Profile 1.1](http://www.ws-i.org/Profiles/BasicProfile-1.0-2004-04-16.html)  es una especificación que consta de un conjunto de especificaciones de servicios web no propietario junto con aclaraciones, ajustes, interpretaciones y ampliaciones de las especificaciones que promueven la interoperabilidad, como SOAP y WSDL.
 
-
+Su objetivo es fomentar y promover la Interoperabilidad de Servicios Web  sobre cualquier plataforma, sobre aplicaciones, y sobre lenguajes de programación.
 
 
 ###El protocolo SOAP
