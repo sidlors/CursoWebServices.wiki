@@ -41,7 +41,7 @@ Al término de este curso, usted debería ser capaz de:
 
 
 ![comp1](http://snag.gy/WrZn2.jpg)
-![comp2](http://tinyurl.com/o49sso9)
+![comp2](http://snag.gy/fGeQ0.jpg)
 
 ________________________________________________________
 
