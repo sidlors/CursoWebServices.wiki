@@ -2,9 +2,18 @@
 
 Dentro de la arquitectura SOA para la implementación de Servicios Web, la interoperabilidad es tal vez el principio más importante. Como método de implementación de SOA, Web Services debe ofrecer importantes beneficios de interoperabilidad, y permitir la ejecución de servicios Web distribuidos en múltiples plataformas de software y arquitecturas de hardware.
 
-[WS-I Basic Profile 1.1](http://www.ws-i.org/Profiles/BasicProfile-1.0-2004-04-16.html)  es una especificación que consta de un conjunto de especificaciones de servicios web no propietario junto con aclaraciones, ajustes, interpretaciones y ampliaciones de las especificaciones que promueven la interoperabilidad, como SOAP y WSDL.
+[WS-I Basic Profile 1.0](http://www.ws-i.org/Profiles/BasicProfile-1.0-2004-04-16.html)  es una especificación que consta de un conjunto de especificaciones de servicios web no propietario junto con aclaraciones, ajustes, interpretaciones y ampliaciones de las especificaciones que promueven la interoperabilidad, como SOAP y WSDL.
 
 Su objetivo es fomentar y promover la Interoperabilidad de Servicios Web  sobre cualquier plataforma, sobre aplicaciones, y sobre lenguajes de programación.
+
+Hay varios estándares que necesitan ser coordinados para llevar a buen término las cuestiones de interoperabilidad de servicios. Dichos estándares se están desarrollando en paralelo y de manera independiente. Para superar estas cuestiones, la WS-I ha desarrollado el concepto de 'perfil' (profile) La WS-I define un perfil como:
+
+Un conjunto de definiciones/especificaciones comúnmente aceptadas por la industria y a partir del apoyo a estándares basados en XML, junto con un conjunto de indicaciones que recomiendan cómo se deben usar las especificaciones para desarrollar servicios web interoperables entre sí.
+
+1. [WS-I Basic Profile 1.0](http://www.ws-i.org/Profiles/BasicProfile-1.0-2004-04-16.html)
+1. [WS-I Basic Profile 1.1](http://www.ws-i.org/Profiles/BasicProfile-1.1.html)
+1. [WS-I Basic Profile 1.2](http://ws-i.org/Profiles/BasicProfile-1.2-2010-11-09.html)
+
 
 
 ###El protocolo SOAP
