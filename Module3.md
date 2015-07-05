@@ -1,3 +1,12 @@
+###WS-I
+
+Dentro de la arquitectura SOA para la implementación de Servicios Web, la interoperabilidad es tal vez el principio más importante. Como método de implementación de SOA, Web Services debe ofrecer importantes beneficios de interoperabilidad, y permitir la ejecución de servicios Web distribuidos en múltiples plataformas de software y arquitecturas de hardware.
+
+[WS-I Basic Profile 1.1](http://www.ws-i.org/Profiles/BasicProfile-1.0-2004-04-16.html)  es una especificación que consta de un conjunto de especificaciones de servicios web no propietario junto con aclaraciones, ajustes, interpretaciones y ampliaciones de las especificaciones que promueven la interoperabilidad, como SOAP y WSDL.
+
+
+
+
 ###El protocolo SOAP
 
 SOAP define los mensajes XML intercambiados entre el consumidor y el proveedor. SOAP es el protocolo de aplicación de servicios web estándar. Le da al mecanismo de comunicación para conectar servicios web e intercambio de datos con formato XML a través de un protocolo de red, comúnmente HTTP. 
