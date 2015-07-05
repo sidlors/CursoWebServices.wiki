@@ -1,5 +1,20 @@
 ##Bienvenido al curso Java Web Services.
+###Objetivos Oficiales de la certificación [Java EE 6 Web Services Developer Certified Expert](http://education.oracle.com/pls/web_prod-plq-dad/db_pages.getpage?page_id=5001&get_params=p_exam_id:1Z0-897&p_org_id=&lang=)
 
+* Create an SOAP web service in a servlet container
+* Create a RESTful web service in a servlet container
+* Create a SOAP based web service implemented by an EJB component
+* Create a RESTful web service implemented by an EJB component
+* Configure JavaEE security for a SOAP web service
+* Create a web service client for a SOAP based web service
+* Create a web service client for a RESTful web service
+* Create a SOAP based web service using Java SE platform
+* Create handlers for SOAP web services
+* Create low-level SOAP web services
+* Use MTOM and MIME in a SOAP web service
+* Use WS-Addressing with a SOAP web service
+* Configure Message Level security for a SOAP web service
+* Apply best practices to design and implement web services
 
 ###Objetivos
 
