@@ -2,8 +2,10 @@ JAX-WS proporciona las herramientas de línea de comandos WSGEN y wsimport para 
 
 Si usted comienza con una clase de bean aplicación, utilice la herramienta de línea de comandos wsgen para generar todos los artefactos de proveedores de servicios web, incluyendo un archivo WSDL si así lo solicita.
 
-If you start with a  WSDL file , use the  wsimport command-line tool to generate all the web services artifacts for either the server or the client. The  wsimport command-line tool processes the WSDL file with schema definitions to generate the portable artifacts, which include the service class, the service endpoint interface class, and the JAXB 2.1 classes for the corresponding XML schema.
-The wsimport tool generates JAX-WS portable artifacts, such as:
+Si usted comienza con un archivo WSDL, utilice la herramienta de línea de comandos wsimport para generar todos los artefactos de servicios Web tanto para el servidor como para el cliente. La herramienta de línea de comandos wsimport procesa el archivo WSDL con definiciones de esquema para generar los artefactos portátiles, que incluyen la clase de servicio, la clase de interfaz de punto final de servicio, y los JAXB 2.1 clases para el esquema XML correspondiente. 
+
+La herramienta wsimport genera JAX-WS artefactos portátiles, tales como:
+
 
 1. Service Endpoint Interface (SEI)
 1. Service
@@ -11,12 +13,29 @@ The wsimport tool generates JAX-WS portable artifacts, such as:
 1. Async Reponse Bean derived from response  wsdl:message (if any)
 1. JAXB generated value types (mapped Java classes from schema types)
 
-Multiple JAX-WS and JAXB binding files can be specified using  -b option and they can be used to customize various things like package names, bean names, etc.
-Example:
 
+>wsimport [options] <wsdl>
+
+Options:
+-d <directory>
+Specify where to place generated output files
+-b <path>
+Specify external JAX-WS or JAXB binding files or additional schema files (Each  <file> must have its own  -b)
+-B <jaxbOption>
+Pass this option to JAXB schema compiler
+-keep
+Keep generated source code files. It is enabled when  -s option.
+-p
+Specifying a target package via this command-line option, overrides any wsdl and schema binding customization for package name and the default package name algorithm defined in the specification.
+-s <directory>
+Specify where to place generated source code files.  -keep is turned on with this option.
+-wsdllocation <location>
+@WebServiceClient.wsdlLocation value
+
+Múltiples archivos JAX-WS y JAXB se pueden especificar mediante la opción -b y pueden ser utilizados para personalizar varias cosas como nombres de paquetes, nombres de bean, etc. Ejemplo:
 >wsimport -p stockquote http://java.boot.by/StockQuote?wsdl
 
-This will generate the Java artifacts and compile them by importing the  http://java.boot.by/StockQuote?wsd
+Esto generará los artefactos Java y los compila  importando el  http://java.boot.by/StockQuote?wsd
 
 _______________________________________________________________________________
 
