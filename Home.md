@@ -18,6 +18,9 @@
 * Configure Message Level security for a SOAP web service
 * Apply best practices to design and implement web services
 
+
+
+
 ###Objetivos
 
 Al término de este curso, usted debería ser capaz de: 
