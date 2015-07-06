@@ -1,6 +1,6 @@
-JAX-WS provides the  wsgen and  wsimport command-line tools to generate portable artifacts for JAX-WS web services. When creating JAX-WS web services, you can start with either a WSDL file or an implementation bean class.
+JAX-WS proporciona las herramientas de línea de comandos WSGEN y wsimport para generar artefactos portátiles para servicios web JAX-WS. Al crear servicios web JAX-WS, usted puede comenzar con un archivo WSDL o una clase bean.
 
-If you start with an  implementation bean class, use the  wsgen command-line tool to generate all the web services provider artifacts, including a WSDL file if requested.
+Si usted comienza con una clase de bean aplicación, utilice la herramienta de línea de comandos wsgen para generar todos los artefactos de proveedores de servicios web, incluyendo un archivo WSDL si así lo solicita.
 
 If you start with a  WSDL file , use the  wsimport command-line tool to generate all the web services artifacts for either the server or the client. The  wsimport command-line tool processes the WSDL file with schema definitions to generate the portable artifacts, which include the service class, the service endpoint interface class, and the JAXB 2.1 classes for the corresponding XML schema.
 The wsimport tool generates JAX-WS portable artifacts, such as:
